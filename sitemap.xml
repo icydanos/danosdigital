@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://danosdigital.cz/</loc><lastmod>2026-12-14</lastmod>
+<xhtml:link rel="alternate" hreflang="cs" href="https://danosdigital.cz/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://danosdigital.cz/en/"/>
+</url>
+<url><loc>https://danosdigital.cz/en/</loc><lastmod>2026-12-14</lastmod>
+<xhtml:link rel="alternate" hreflang="cs" href="https://danosdigital.cz/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://danosdigital.cz/en/"/>
+</url>
+<url><loc>https://danosdigital.cz/ochrana-udaju</loc><lastmod>2026-12-14</lastmod>
+<xhtml:link rel="alternate" hreflang="cs" href="https://danosdigital.cz/ochrana-udaju"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://danosdigital.cz/en/privacy"/>
+</url>
+<url><loc>https://danosdigital.cz/en/privacy</loc><lastmod>2026-12-14</lastmod>
+<xhtml:link rel="alternate" hreflang="cs" href="https://danosdigital.cz/ochrana-udaju"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://danosdigital.cz/en/privacy"/>
+</url>
+</urlset>
